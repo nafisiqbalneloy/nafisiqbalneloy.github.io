@@ -166,22 +166,34 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
       <div class="sec-head"><h2>Projects</h2><p>Things I've built, all on GitHub</p></div>
       <div class="cards">
         <article class="card">
+          <h3>Crop Guardian</h3>
+          <p>Built with my hackathon team for farmers in Bangladesh. Take a photo of a sick leaf and two AI models diagnose it independently. When they disagree, it says so instead of guessing. RAG backs the advice with farming knowledge.</p>
+          <ul><li>FastAPI, PyTorch, Gemini, React</li><li>RAG with ChromaDB</li></ul>
+          <a class="go" href="https://github.com/nafisiqbalneloy/crop-guardian">View repository →</a>
+        </article>
+        <article class="card">
+          <h3><span lang="bn">গানবাক্স</span> (Gaanbaksho)</h3>
+          <p>Make a box, share its link, and friends anonymously drop in songs with the story behind each one. You open the box and play them on a turntable.</p>
+          <ul><li>JavaScript, Node.js, PostgreSQL</li><li>No sign-up, just a name and a key</li></ul>
+          <a class="go" href="https://gaanbaksho.vercel.app">Open it →</a> &nbsp; <a class="go" href="https://github.com/nafisiqbalneloy/gaanbaksho">Repository →</a>
+        </article>
+        <article class="card">
           <h3>Garbage Classification</h3>
-          <p>Fine-tuned an EfficientNet-B6 model that sorts waste photos into 10 classes, with a Gradio demo.</p>
+          <p>Fine-tuned an EfficientNet-B6 model that sorts waste photos into 10 classes, 94% accurate on the test set, with a Gradio demo.</p>
                     <ul><li>PyTorch, Gradio</li><li>Computer vision, transfer learning</li></ul>
           <a class="go" href="https://github.com/nafisiqbalneloy/Garbage-Classification-Using-Deep-Learning">View repository →</a>
+        </article>
+        <article class="card">
+          <h3>MiniVerse</h3>
+          <p>Glass cases for minifigure collectors. Upload a photo, the background goes away in your browser, and the figure stands in your case for others to visit.</p>
+          <ul><li>Next.js, TypeScript, PostgreSQL</li></ul>
+          <a class="go" href="https://miniverse-cases.vercel.app">Open it →</a> &nbsp; <a class="go" href="https://github.com/nafisiqbalneloy/miniverse">Repository →</a>
         </article>
         <article class="card">
           <h3>CampusCruise</h3>
           <p>Students-only bike ride-sharing for UIU. It began as a full SRS and Figma prototype and is now a working app with verified accounts, ride matching, driver approval, fare chat, ratings and an admin dashboard.</p>
           <ul><li>Node.js, SQLite, REST API, no third-party dependencies</li></ul>
           <a class="go" href="https://github.com/nafisiqbalneloy/CampusCruise">View repository →</a>
-        </article>
-        <article class="card">
-          <h3>CropVerse</h3>
-          <p>A farmer-to-buyer marketplace with chat, disease alerts and price trends. Database triggers and transactions keep orders consistent.</p>
-          <ul><li>Node.js, Express, MySQL</li><li>Relational design</li></ul>
-          <a class="go" href="https://github.com/nafisiqbalneloy/CropVerse">View repository →</a>
         </article>
         <article class="card">
           <h3>Meteor Dodge</h3>
@@ -194,7 +206,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 
     <section id="about" class="about">
       <div class="sec-head"><h2>About</h2><p>A short intro</p></div>
-      <p>I'm a Computer Science and Engineering student at UIU, majoring in Artificial Intelligence and Data Science. I learn best by building, so most of what I know comes from projects: an image classifier, a farmer marketplace, a campus bike-sharing app and a music-sharing app.</p>
+      <p>I'm a Computer Science and Engineering student at UIU, majoring in Artificial Intelligence and Data Science. I learn best by building, so most of what I know comes from projects: a crop disease assistant, an image classifier, a campus bike-sharing app and an anonymous song box.</p>
       <p>In November 2026 I started as a Sales Executive at Intelio Labs, a software startup, where I work with clients and projects instead of just code.</p>
       <p>I'm also at the very start of my final year project, in a group of five, on the security of retrieval-augmented language models, including Bangla text. We're still reading papers, so there's nothing to show yet.</p>
     </section>
